@@ -1,0 +1,129 @@
+body
+{
+    background-image: url(pictures/back.webp);
+    background-attachment: fixed;
+    background-size:cover;
+}
+
+.row
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.form
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.top
+{
+    border: 1.5vw solid blue;
+    border-radius: 1vw;
+    background-color: #ffffff50;
+    padding-bottom: 3vh;
+}
+
+.middle
+{
+    display: flex;
+    flex-direction: row;
+}
+
+.middle-left
+{
+    border: 1vw solid blue;
+    border-radius: 1vw;
+    width: 50vw;
+    height: auto;
+    margin-top: 1vh;
+    margin-right: 0.5vw;
+    background-color: #ffffff50;
+}
+
+.middle-right
+{
+    border: 1vw solid blue;
+    border-radius: 1vw;
+    width: 50vw;
+    height: auto;
+    margin-top: 1vh;
+    margin-left: 0.5vw;
+    background-color: #ffffff50;
+}
+
+.bottom
+{
+    border: 1.5vw solid blue;
+    border-radius: 1vw;
+    background-color: #ffffff50;
+    margin-top: 1vh;
+}
+
+
+.p0
+{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 10vw;
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+}
+
+.p0:active
+{
+    color: blue;
+}
+
+.p1
+{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 5vw;
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+}
+
+.p2
+{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 4vw;
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+}
+
+.img0
+{
+    width: 10vw;
+    height: 10vw;
+    margin-left: 5vw;
+    border: 0.1vw solid blue;
+}
+
+.input
+{
+    width: 40vw;
+    height: 4vh;
+    margin-bottom: 1vh;
+}
+
+.button
+{
+    width: 40vw;
+    height: 4vh;
+    margin-bottom: 1vh;
+}
+
+fieldset 
+{
+    margin-left: 10vw;
+    margin-right: 10vw;
+    margin-bottom: 2vh;
+    background-color: #ffffff60;
+}
